@@ -1,0 +1,29 @@
+{
+  "title": "MAO AI 2026 Global Appointment-Business Voicemail & Unattended-Hours Study (N = 17,192, Zero-PII Dataset)",
+  "upload_type": "dataset",
+  "description": "Zero-PII empirical benchmark auditing weekly business hours, weekend closure rates, early weekday/Friday closing gaps, midday gaps, own-website penetration, and median Google ratings across 17,192 independent appointment businesses in 14 countries, 38 cities, and 169 indexable cohorts (n >= 15).",
+  "creators": [
+    {
+      "name": "MAO AI Research",
+      "affiliation": "MAO AI (voice.universomaoai.com)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "appointment businesses",
+    "missed calls benchmark",
+    "voicemail leakage",
+    "SMB telephony 2026",
+    "AI receptionist",
+    "conditional call forwarding"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://voice.universomaoai.com/study/2026-global-missed-calls-index",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "contact": "soporte@universomaoai.com"
+}

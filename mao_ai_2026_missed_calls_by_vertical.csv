@@ -1,0 +1,7 @@
+vertical_slug,label_en,label_es,n_businesses,median_closed_hours_wk,median_unattended_pct,weekend_closed_pct,early_close_pct,midday_gap_pct,median_google_rating,median_google_reviews,median_ticket_usd
+dental,Dental & Implant Clinics,Clínicas Dentales e Implantes,4442,123,73.0,94.2,71.2,20.6,4.9,100,1200
+law-firms,Law Firms & Legal Intake Practices,Despachos de Abogados y Firmas Legales,4108,123,73.0,82.6,65.3,12.1,4.9,49,2500
+medspa,"MedSpas, Laser & Aesthetic Clinics","MedSpas, Medicina Estética y Clínicas Láser",3748,123,73.0,92.3,56.1,8.4,4.9,84,850
+physio,"Physical Therapy, Chiropractic & Rehab Clinics","Fisioterapia, Quiropráctica y Rehabilitación",2606,123,73.0,89.8,48.6,17.0,4.9,67,450
+hvac,"HVAC, Plumbing & Mechanical Contractors",Climatización HVAC y Servicios Técnicos,1147,113,67.0,38.4,28.4,7.6,4.9,54,1800
+vet,Veterinary Clinics & Pet Care Hospitals,Clínicas Veterinarias y Hospitales de Mascotas,1141,118,70.0,73.3,48.9,10.7,4.6,234,400
